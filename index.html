@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/index.js" defer></script>
+</head>
+<body>
+
+    <form class="calculator-form">
+        <h1>Calculadora</h1>
+        <h2>Digite os números que deseja calcular</h2>
+        <input type="number" id="n1" placeholder="1 número">
+        <label for="op" id="opLabel"></label>
+        <select name="op" id="op" for="op">
+            <option value="soma">+</option>
+            <option value="subtracao">-</option>
+            <option value="multiplicacao">X</option>
+            <option value="divisao">/</option>
+        </select>
+        
+        <input type="number" id="n2" placeholder="2 número">
+        <button type="submit" id="btn">Calcular</button>
+       
+        <h2>Resultado: </h2>
+        <input type="text" id="result" disabled>
+        <button type="reset" id="btn2">Limpar</button>
+
+    </form>
+ 
+    
+</body>
+</html>
